@@ -1,0 +1,9 @@
+# Maven build output
+target/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE caches (keep .project/.classpath/.settings as they are committed)
+*.log
